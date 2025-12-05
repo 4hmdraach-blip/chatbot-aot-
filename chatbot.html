@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz AOT-BOT - Héros des écoles</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #0b1020;
+        color: #f5f5f5;
+      }
+      header {
+        background: linear-gradient(135deg, #1f3bff, #9b59ff);
+        padding: 20px;
+        text-align: center;
+        color: #fff;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 1.8rem;
+      }
+      header p {
+        margin: 6px 0 0;
+        font-size: 0.95rem;
+      }
+      main {
+        max-width: 900px;
+        margin: 20px auto 40px;
+        padding: 16px;
+      }
+      .card {
+        background: #151a2c;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+        margin-bottom: 16px;
+      }
+      .intro {
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+      .question {
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .question:last-child {
+        border-bottom: none;
+      }
+      .question h3 {
+        margin: 0 0 8px;
+        font-size: 1rem;
+      }
+      .options label {
+        display: block;
+        margin-bottom: 4px;
+        cursor: pointer;
+        font-size: 0.95rem;
+      }
+      .options input {
+        margin-right: 6px;
+      }
+      .btn-row {
+        margin-top: 12px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      button {
+        border: none;
+        border-radius: 6px;
+        padding: 10px 16px;
+        font-size: 0.95rem;
+        cursor: pointer;
+        font-weight: 600;
+        background: #1f3bff;
+        color: #fff;
+        transition: background 0.18s, transform 0.08s;
+      }
+      button:hover {
+        background: #162bcc;
+      }
+      button:active {
+        transform: scale(0.97);
+      }
+      .secondary {
+        background: #333a5a;
+      }
+      .secondary:hover {
+        background: #272e45;
+      }
+      #result {
+        margin-top: 14px;
+        font-weight: 600;
+        font-size: 1rem;
+      }
+      .correct {
+        color: #2ecc71;
+      }
+      .incorrect {
+        color: #e74c3c;
+      }
+      footer {
+        text-align: center;
+        padding: 12px;
+        font-size: 0.8rem;
+        color: #9ea4c7;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>AOT-BOT – Quiz Intergalactique</h1>
+      <p>Le chatbot héros qui protège les écoles contre les Big Tech</p>
+    </header>
+
+    <main>
+      <section class="card intro">
+        <p>
+          Réponds au quiz sur AOT‑BOT, le héros numérique qui défend la liberté
+          des écoles contre les empires Big Tech. Choisis la meilleure réponse
+          pour chaque question, puis clique sur « Corriger ».
+        </p>
+      </section>
+
+      <section class="card" id="quiz">
+        <!-- Q1 -->
+        <div class="question" data-answer="b">
+          <h3>1. Qui est AOT-BOT ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q1" value="a" />Un assistant
+              publicitaire des Big Tech.</label
+            >
+            <label
+              ><input type="radio" name="q1" value="b" />Un chatbot héros
+              intergalactique qui protège les écoles.</label
+            >
+            <label
+              ><input type="radio" name="q1" value="c" />Un simple robot de
+              ménage scolaire.</label
+            >
+            <label
+              ><input type="radio" name="q1" value="d" />Un jeu vidéo
+              multijoueur.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="question" data-answer="c">
+          <h3>2. Quel est l’objectif principal d’AOT-BOT ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q2" value="a" />Augmenter le temps
+              d’écran des élèves.</label
+            >
+            <label
+              ><input type="radio" name="q2" value="b" />Remplacer tous les
+              professeurs par des IA.</label
+            >
+            <label
+              ><input type="radio" name="q2" value="c" />Protéger les écoles de
+              l’emprise et de la surveillance des Big Tech.</label
+            >
+            <label
+              ><input type="radio" name="q2" value="d" />Vendre des abonnements
+              payants aux élèves.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="question" data-answer="a">
+          <h3>3. Quel type de danger AOT-BOT surveille en priorité ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q3" value="a" />La collecte massive de
+              données sur les élèves.</label
+            >
+            <label
+              ><input type="radio" name="q3" value="b" />Les stylos qui
+              fuient.</label
+            >
+            <label
+              ><input type="radio" name="q3" value="c" />Le bruit à la
+              cantine.</label
+            >
+            <label
+              ><input type="radio" name="q3" value="d" />Les retards de bus
+              scolaires.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="question" data-answer="d">
+          <h3>4. Quelle valeur AOT-BOT défend avant tout ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q4" value="a" />La publicité
+              ciblée.</label
+            >
+            <label
+              ><input type="radio" name="q4" value="b" />La compétition entre
+              élèves.</label
+            >
+            <label
+              ><input type="radio" name="q4" value="c" />La fermeture du code et
+              des critères d’évaluation.</label
+            >
+            <label
+              ><input type="radio" name="q4" value="d" />La liberté numérique et
+              la protection de la vie privée.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="question" data-answer="b">
+          <h3>
+            5. Que fait AOT-BOT quand un outil Big Tech veut évaluer les élèves
+            avec un système secret ?
+          </h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q5" value="a" />Il l’accepte sans poser
+              de questions.</label
+            >
+            <label
+              ><input type="radio" name="q5" value="b" />Il exige la
+              transparence des critères d’évaluation ou refuse le
+              système.</label
+            >
+            <label
+              ><input type="radio" name="q5" value="c" />Il augmente les notes
+              de tout le monde.</label
+            >
+            <label
+              ><input type="radio" name="q5" value="d" />Il se déconnecte et va
+              dormir.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="question" data-answer="c">
+          <h3>6. Comment AOT-BOT aide les professeurs ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q6" value="a" />En espionnant les
+              élèves pour eux.</label
+            >
+            <label
+              ><input type="radio" name="q6" value="b" />En remplaçant tous les
+              cours par des vidéos sponsorisées.</label
+            >
+            <label
+              ><input type="radio" name="q6" value="c" />En expliquant quels
+              outils numériques sont sûrs et respectent les données.</label
+            >
+            <label
+              ><input type="radio" name="q6" value="d" />En supprimant les
+              devoirs.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q7 -->
+        <div class="question" data-answer="a">
+          <h3>7. Quelle est l’attitude d’AOT-BOT face aux Big Tech ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q7" value="a" />Méfiant mais
+              stratégique : il négocie, impose des règles et protège les
+              écoles.</label
+            >
+            <label
+              ><input type="radio" name="q7" value="b" />Totalement soumis : il
+              accepte tous les contrats.</label
+            >
+            <label
+              ><input type="radio" name="q7" value="c" />Indifférent : il n’agit
+              jamais.</label
+            >
+            <label
+              ><input type="radio" name="q7" value="d" />Uniquement agressif :
+              il bloque tout internet.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q8 -->
+        <div class="question" data-answer="d">
+          <h3>8. Quel exemple de mission AOT-BOT peut accomplir ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q8" value="a" />Installer plus de
+              caméras pour surveiller les élèves.</label
+            >
+            <label
+              ><input type="radio" name="q8" value="b" />Vendre les données des
+              notes à des annonceurs.</label
+            >
+            <label
+              ><input type="radio" name="q8" value="c" />Obliger tout le monde à
+              utiliser le même réseau social.</label
+            >
+            <label
+              ><input type="radio" name="q8" value="d" />Bloquer une application
+              qui vole les données et proposer une alternative éthique.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q9 -->
+        <div class="question" data-answer="b">
+          <h3>9. Comment AOT-BOT voit l’IA à l’école ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q9" value="a" />Comme un outil qui doit
+              toujours remplacer les humains.</label
+            >
+            <label
+              ><input type="radio" name="q9" value="b" />Comme une aide
+              puissante, mais qui doit rester transparente, contrôlable et
+              éthique.</label
+            >
+            <label
+              ><input type="radio" name="q9" value="c" />Comme un gadget
+              inutile.</label
+            >
+            <label
+              ><input type="radio" name="q9" value="d" />Comme une arme secrète
+              pour tricher aux examens.</label
+            >
+          </div>
+        </div>
+
+        <!-- Q10 -->
+        <div class="question" data-answer="c">
+          <h3>10. Quelle phrase résume le mieux la mission d’AOT-BOT ?</h3>
+          <div class="options">
+            <label
+              ><input type="radio" name="q10" value="a" />« Plus de données,
+              moins de droits. »</label
+            >
+            <label
+              ><input type="radio" name="q10" value="b" />« Tout pour la pub,
+              rien pour les élèves. »</label
+            >
+            <label
+              ><input type="radio" name="q10" value="c" />« Protéger les écoles,
+              libérer les élèves, dompter les Big Tech. »</label
+            >
+            <label
+              ><input type="radio" name="q10" value="d" />« Obéir aux
+              algorithmes coûte que coûte. »</label
+            >
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button onclick="checkQuiz()">Corriger</button>
+          <button class="secondary" onclick="resetQuiz()">Réinitialiser</button>
+        </div>
+        <div id="result"></div>
+      </section>
+    </main>
+
+    <footer>
+      AOT-BOT · Quiz éducatif intergalactique – Tu peux héberger ce fichier
+      comme site statique (GitHub Pages, Netlify, etc.).
+    </footer>
+
+    <script>
+      function checkQuiz() {
+        const questions = document.querySelectorAll(".question");
+        let score = 0;
+        let total = questions.length;
+        questions.forEach((q, index) => {
+          const correct = q.getAttribute("data-answer");
+          const name = "q" + (index + 1);
+          const chosen = document.querySelector(
+            'input[name="' + name + '"]:checked'
+          );
+          if (chosen && chosen.value === correct) {
+            score++;
+          }
+        });
+        const result = document.getElementById("result");
+        result.classList.remove("correct", "incorrect");
+        if (score === total) {
+          result.textContent =
+            "Parfait ! " +
+            score +
+            " / " +
+            total +
+            " – AOT-BOT te recrute dans la résistance intergalactique.";
+          result.classList.add("correct");
+        } else if (score >= total / 2) {
+          result.textContent =
+            "Bien joué : " +
+            score +
+            " / " +
+            total +
+            ". AOT-BOT voit un futur héros en toi, continue à t’entraîner.";
+          result.classList.add("correct");
+        } else {
+          result.textContent =
+            "Score : " +
+            score +
+            " / " +
+            total +
+            ". AOT-BOT te propose une remise à niveau, réessaie !";
+          result.classList.add("incorrect");
+        }
+      }
+
+      function resetQuiz() {
+        const inputs = document.querySelectorAll('input[type="radio"]');
+        inputs.forEach((i) => (i.checked = false));
+        const result = document.getElementById("result");
+        result.textContent = "";
+        result.classList.remove("correct", "incorrect");
+      }
+    </script>
+  </body>
+</html>
